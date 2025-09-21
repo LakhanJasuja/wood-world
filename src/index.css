@@ -1,0 +1,142 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&display=swap');
+
+/* base styles */
+* {
+  margin: 0;
+  font-family: "Quicksand";
+  color: #333;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+.navbar {
+  padding: 15px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.navbar h1 {
+  color: #fff;
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.navbar .tagline {
+  color: #F4A460;
+  font-size: 12px;
+  font-weight: 400;
+  margin-top: -2px;
+  font-style: italic;
+}
+
+.navbar .links {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  font-size: 14px;
+}
+
+.navbar a:hover {
+  background-color: rgba(255,255,255,0.1);
+  transform: translateY(-1px);
+}
+
+.navbar a.active {
+  background-color: rgba(255,255,255,0.2);
+  font-weight: 600;
+  border-bottom: 2px solid #F4A460;
+  transform: translateY(-1px);
+}
+
+.navbar .contact-btn {
+  background-color: #FF6B35;
+  color: white !important;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(255,107,53,0.3);
+}
+
+.navbar .contact-btn.active {
+  background-color: #E55A2B;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(255,107,53,0.4);
+  border-bottom: 2px solid #fff;
+}
+
+.navbar .contact-btn:hover {
+  background-color: #E55A2B;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(255,107,53,0.4);
+}
+
+/* Responsive navbar */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    padding: 15px 20px;
+    gap: 15px;
+  }
+  
+  .navbar .links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+  }
+  
+  .navbar a {
+    padding: 6px 12px;
+    font-size: 13px;
+  }
+  
+  .navbar h1 {
+    font-size: 24px;
+  }
+  
+  .navbar .tagline {
+    font-size: 11px;
+  }
+}
+
+.content {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+/* blog previews / list */
+.blog-preview {
+  padding: 10px 16px;
+  margin: 20px 0;
+  border-bottom: 1px solid #fafafa;
+}
+.blog-preview:hover {
+  box-shadow: 1px 3px 5px rgba(0,0,0,0.1);
+}
+.blog-preview h2 {
+  font-size: 20px;
+  color: #f1356d;
+}
